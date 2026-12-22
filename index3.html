@@ -187,7 +187,7 @@
   <!-- CONTENEDOR PRINCIPAL DE VISTAS -->
   <main class="flex-grow">
 
-    <!-- ==================== VISTA 1: INICIO (RESUMEN EJECUTIVO Y EXPLORACIÓN) ==================== -->
+    <!-- ==================== VISTA 1: INICIO ==================== -->
     <section id="view-inicio" class="page-view fade-in relative pt-28 pb-20 sm:pt-36 sm:pb-24 overflow-hidden hero-pattern">
       <div class="absolute inset-0 bg-gradient-to-br from-white via-white/95 to-ghfau-tealSoft/60 pointer-events-none"></div>
       <div class="hidden md:block absolute -top-24 -right-24 w-96 h-96 bg-ghfau-teal/10 rounded-full blur-3xl pointer-events-none"></div>
@@ -196,7 +196,6 @@
       <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           
-          <!-- Columna Izquierda: Resumen de lo que hace la empresa -->
           <div class="lg:col-span-7 space-y-6">
             <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-ghfau-navy/5 border border-ghfau-navy/15 text-ghfau-navy text-xs sm:text-sm font-semibold">
               <span class="w-2 h-2 rounded-full bg-ghfau-teal animate-pulse"></span>
@@ -211,7 +210,6 @@
               <strong class="text-ghfau-navy font-semibold">“No solo identificamos lo que está fallando; acompañamos a nuestros clientes en la transformación de lo que necesita mejorar.”</strong> Somos una firma dominicana especializada en consultoría, auditoría médica, facturación y gestión integral para clínicas, hospitales y centros médicos.
             </p>
 
-            <!-- Botones de Acción -->
             <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-2">
               <button type="button" onclick="navigateTo('contacto')" class="inline-flex items-center justify-center gap-2.5 bg-ghfau-navy hover:bg-ghfau-navyDark text-white font-semibold px-7 py-4 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-200 text-center">
                 <span>Solicitar Diagnóstico Institucional</span>
@@ -223,7 +221,6 @@
               </button>
             </div>
 
-            <!-- Sello de confianza -->
             <div class="pt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-500 font-medium">
               <div class="flex items-center gap-1.5">
                 <i data-lucide="shield-check" class="w-4 h-4 text-ghfau-teal"></i>
@@ -240,7 +237,6 @@
             </div>
           </div>
 
-          <!-- Columna Derecha: Tarjeta Interactiva de Impacto -->
           <div class="lg:col-span-5">
             <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-soft border border-slate-200/80 relative">
               <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-6">
@@ -311,7 +307,6 @@
           </div>
         </div>
 
-        <!-- Guía Rápida de Exploración (Accesos directos a las otras vistas) -->
         <div class="mt-16 pt-12 border-t border-slate-200/70">
           <div class="flex items-center justify-between mb-6">
             <div>
@@ -369,10 +364,9 @@
       </div>
     </section>
 
-    <!-- ==================== VISTA 2: NOSOTROS (OCULTA AL INICIO) ==================== -->
+    <!-- ==================== VISTA 2: NOSOTROS ==================== -->
     <section id="view-nosotros" class="page-view hidden fade-in pt-28 pb-20 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start mb-16">
           <div class="lg:col-span-6 space-y-4">
             <span class="inline-block text-xs font-bold uppercase tracking-widest text-ghfau-teal bg-ghfau-tealSoft px-3.5 py-1.5 rounded-full">
@@ -408,7 +402,6 @@
           </div>
         </div>
 
-        <!-- 6 Problemáticas que Resolvemos -->
         <div class="mb-20">
           <div class="text-center max-w-3xl mx-auto mb-10">
             <h3 class="font-display font-bold text-2xl sm:text-3xl text-ghfau-navy">
@@ -500,7 +493,6 @@
           </div>
         </div>
 
-        <!-- Filosofía Estratégica -->
         <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
             <div>
@@ -509,15 +501,9 @@
             </div>
 
             <div class="inline-flex flex-wrap gap-2 bg-white p-1.5 rounded-2xl border border-slate-200 shadow-sm" role="tablist">
-              <button type="button" onclick="switchPhilosophyTab('mision')" id="tab-mision" class="phil-tab px-4 py-2.5 rounded-xl text-sm font-semibold bg-ghfau-navy text-white transition-all">
-                Misión
-              </button>
-              <button type="button" onclick="switchPhilosophyTab('vision')" id="tab-vision" class="phil-tab px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-ghfau-navy transition-all">
-                Visión
-              </button>
-              <button type="button" onclick="switchPhilosophyTab('valores')" id="tab-valores" class="phil-tab px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-ghfau-navy transition-all">
-                10 Valores Institucionales
-              </button>
+              <button type="button" onclick="switchPhilosophyTab('mision')" id="tab-mision" class="phil-tab px-4 py-2.5 rounded-xl text-sm font-semibold bg-ghfau-navy text-white transition-all">Misión</button>
+              <button type="button" onclick="switchPhilosophyTab('vision')" id="tab-vision" class="phil-tab px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-ghfau-navy transition-all">Visión</button>
+              <button type="button" onclick="switchPhilosophyTab('valores')" id="tab-valores" class="phil-tab px-4 py-2.5 rounded-xl text-sm font-semibold text-slate-600 hover:text-ghfau-navy transition-all">10 Valores Institucionales</button>
             </div>
           </div>
 
@@ -554,21 +540,18 @@
           </div>
         </div>
 
-        <!-- Botón Siguiente Paso -->
         <div class="mt-12 flex justify-end">
           <button type="button" onclick="navigateTo('servicios')" class="inline-flex items-center gap-2 bg-ghfau-teal hover:bg-ghfau-tealBright text-white font-semibold px-6 py-3.5 rounded-xl shadow-md transition-all">
             <span>Continuar a Cartera de 21 Servicios</span>
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
         </div>
-
       </div>
     </section>
 
-    <!-- ==================== VISTA 3: CARTERA DE SERVICIOS (OCULTA AL INICIO) ==================== -->
+    <!-- ==================== VISTA 3: CARTERA DE SERVICIOS ==================== -->
     <section id="view-servicios" class="page-view hidden fade-in pt-28 pb-20 bg-slate-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <div class="text-center max-w-3xl mx-auto mb-10">
           <span class="inline-block text-xs font-bold uppercase tracking-widest text-ghfau-teal bg-ghfau-tealSoft px-3.5 py-1.5 rounded-full mb-3">
             Portafolio Especializado
@@ -581,25 +564,14 @@
           </p>
         </div>
 
-        <!-- Barra de Filtros y Buscador -->
         <div class="bg-white rounded-2xl p-4 sm:p-5 shadow-card border border-slate-200/80 mb-8">
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div class="flex flex-wrap gap-2" id="service-filters">
-              <button type="button" data-filter="all" class="service-filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-ghfau-navy text-white transition-all">
-                Todos (21)
-              </button>
-              <button type="button" data-filter="gestion" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">
-                Gestión y Procesos Hospitalarios
-              </button>
-              <button type="button" data-filter="facturacion" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">
-                Facturación y Auditoría Médica
-              </button>
-              <button type="button" data-filter="ars" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">
-                Relaciones y Tarifas con ARS
-              </button>
-              <button type="button" data-filter="indicadores" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">
-                Indicadores, Calidad y Capacitación
-              </button>
+              <button type="button" data-filter="all" class="service-filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-ghfau-navy text-white transition-all">Todos (21)</button>
+              <button type="button" data-filter="gestion" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">Gestión y Procesos Hospitalarios</button>
+              <button type="button" data-filter="facturacion" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">Facturación y Auditoría Médica</button>
+              <button type="button" data-filter="ars" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">Relaciones y Tarifas con ARS</button>
+              <button type="button" data-filter="indicadores" class="service-filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-ghfau-tealSoft hover:text-ghfau-navy transition-all">Indicadores, Calidad y Capacitación</button>
             </div>
 
             <div class="relative w-full lg:w-72">
@@ -610,17 +582,14 @@
           </div>
         </div>
 
-        <!-- Grid de los 21 Servicios -->
         <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
-        <!-- Mensaje vacío -->
         <div id="services-empty" class="hidden text-center py-12 bg-white rounded-2xl border border-slate-200">
           <i data-lucide="search-x" class="w-10 h-10 text-slate-400 mx-auto mb-2"></i>
           <p class="font-semibold text-ghfau-navy">No se encontraron servicios con ese criterio</p>
           <p class="text-sm text-slate-500 mt-1">Intenta con otra palabra clave o selecciona "Todos (21)".</p>
         </div>
 
-        <!-- Navegación Inferior -->
         <div class="mt-12 flex flex-wrap items-center justify-between gap-4">
           <button type="button" onclick="navigateTo('inicio')" class="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-ghfau-navy">
             <i data-lucide="arrow-left" class="w-4 h-4"></i>
@@ -631,14 +600,12 @@
             <i data-lucide="arrow-right" class="w-4 h-4"></i>
           </button>
         </div>
-
       </div>
     </section>
 
-    <!-- ==================== VISTA 4: PLANES (OCULTA AL INICIO) ==================== -->
+    <!-- ==================== VISTA 4: PLANES ==================== -->
     <section id="view-planes" class="page-view hidden fade-in pt-28 pb-20 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <div class="text-center max-w-3xl mx-auto mb-14">
           <span class="inline-block text-xs font-bold uppercase tracking-widest text-ghfau-teal bg-ghfau-tealSoft px-3.5 py-1.5 rounded-full mb-3">
             Líneas Comerciales
@@ -652,14 +619,11 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch mb-16">
-          
           <!-- PLAN STANDARD -->
           <div class="flex flex-col justify-between bg-slate-50 rounded-3xl p-7 sm:p-8 border border-slate-200 hover:border-ghfau-navy/40 shadow-card transition-all">
             <div>
               <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-200 text-slate-700">
-                  Nivel Inicial
-                </span>
+                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-slate-200 text-slate-700">Nivel Inicial</span>
                 <span class="text-xs font-semibold text-slate-500">Acompañamiento Puntual</span>
               </div>
               <h3 class="font-display font-extrabold text-2xl text-ghfau-navy">STANDARD</h3>
@@ -667,31 +631,14 @@
               <p class="text-xs text-slate-600 mt-3 leading-relaxed border-b border-slate-200 pb-4">
                 Ideal para instituciones que buscan estandarizar procedimientos básicos, corregir errores frecuentes y establecer controles iniciales.
               </p>
-
               <ul class="mt-5 space-y-3 text-sm text-slate-700">
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Diagnóstico inicial de procesos y situación actual</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Gestión de procesos y calidad en salud (nivel inicial)</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Asesoría puntual en facturación y auditoría</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Talleres básicos de inducción al personal</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Orientación normativa y recomendaciones para estandarizar</span>
-                </li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Diagnóstico inicial de procesos y situación actual</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Gestión de procesos y calidad en salud (nivel inicial)</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Asesoría puntual en facturación y auditoría</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Talleres básicos de inducción al personal</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Orientación normativa y recomendaciones para estandarizar</span></li>
               </ul>
             </div>
-
             <div class="mt-8 pt-4 border-t border-slate-200">
               <button type="button" onclick="selectPlanAndNavigate('Standard')" class="w-full py-3.5 px-5 rounded-xl font-semibold text-sm bg-white hover:bg-ghfau-navy text-ghfau-navy hover:text-white border-2 border-ghfau-navy transition-all">
                 Seleccionar Plan Standard
@@ -704,12 +651,9 @@
             <div class="absolute -top-3.5 right-6 bg-ghfau-teal text-white text-[11px] font-extrabold uppercase tracking-wider px-3.5 py-1 rounded-full shadow-md">
               Más Solicitado
             </div>
-
             <div>
               <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-ghfau-teal/20 text-ghfau-tealBright border border-ghfau-teal/40">
-                  Nivel Intermedio
-                </span>
+                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-ghfau-teal/20 text-ghfau-tealBright border border-ghfau-teal/40">Nivel Intermedio</span>
                 <span class="text-xs font-semibold text-slate-300">Seguimiento 3 Meses</span>
               </div>
               <h3 class="font-display font-extrabold text-2xl text-white">PREMIUM</h3>
@@ -717,31 +661,14 @@
               <p class="text-xs text-slate-300 mt-3 leading-relaxed border-b border-white/15 pb-4">
                 Diseñado para reducir glosas elevadas, intervenir áreas críticas de facturación/auditoría y medir resultados reales durante 3 meses.
               </p>
-
               <ul class="mt-5 space-y-3 text-sm text-slate-100">
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i>
-                  <span><strong>Diagnóstico inicial + Gestión hospitalaria</strong></span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i>
-                  <span>Intervención en facturación, auditoría médica y de cuentas</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i>
-                  <span>Capacitación especializada (presencial o virtual)</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i>
-                  <span>Calidad en salud, supervisión y contratación con ARS</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i>
-                  <span>Plan sectorial de mejora continua y seguimiento mensual de indicadores (3 meses)</span>
-                </li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i><span><strong>Diagnóstico inicial + Gestión hospitalaria</strong></span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i><span>Intervención en facturación, auditoría médica y de cuentas</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i><span>Capacitación especializada (presencial o virtual)</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i><span>Calidad en salud, supervisión y contratación con ARS</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-tealBright flex-shrink-0 mt-0.5"></i><span>Plan sectorial de mejora continua y seguimiento mensual de indicadores (3 meses)</span></li>
               </ul>
             </div>
-
             <div class="mt-8 pt-4 border-t border-white/15">
               <button type="button" onclick="selectPlanAndNavigate('Premium')" class="w-full py-3.5 px-5 rounded-xl font-semibold text-sm bg-ghfau-teal hover:bg-ghfau-tealBright text-white shadow-lg transition-all">
                 Seleccionar Plan Premium
@@ -753,9 +680,7 @@
           <div class="flex flex-col justify-between bg-slate-50 rounded-3xl p-7 sm:p-8 border border-slate-200 hover:border-ghfau-teal shadow-card transition-all">
             <div>
               <div class="flex items-center justify-between mb-4">
-                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-ghfau-navy/10 text-ghfau-navy">
-                  Nivel Avanzado
-                </span>
+                <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-ghfau-navy/10 text-ghfau-navy">Nivel Avanzado</span>
                 <span class="text-xs font-semibold text-ghfau-teal">Acompañamiento 1 Año</span>
               </div>
               <h3 class="font-display font-extrabold text-2xl text-ghfau-navy">PLATINUM</h3>
@@ -763,41 +688,22 @@
               <p class="text-xs text-slate-600 mt-3 leading-relaxed border-b border-slate-200 pb-4">
                 Reestructuración organizacional completa, dirección estratégica, negociación tarifaria con ARS, habilitación y acompañamiento anual.
               </p>
-
               <ul class="mt-5 space-y-3 text-sm text-slate-700">
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span><strong>Todo lo incluido en el Plan Premium</strong></span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Contratación y negociación tarifaria con ARS</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Habilitación y renovación de centros hospitalarios</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Gestión de personal, manuales de procedimientos y formación ejecutiva</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-                  <span>Transformación organizacional, informes de producción y acompañamiento continuo por 1 año</span>
-                </li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span><strong>Todo lo incluido en el Plan Premium</strong></span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Contratación y negociación tarifaria con ARS</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Habilitación y renovación de centros hospitalarios</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Gestión de personal, manuales de procedimientos y formación ejecutiva</span></li>
+                <li class="flex items-start gap-2.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-ghfau-teal flex-shrink-0 mt-0.5"></i><span>Transformación organizacional, informes de producción y acompañamiento continuo por 1 año</span></li>
               </ul>
             </div>
-
             <div class="mt-8 pt-4 border-t border-slate-200">
               <button type="button" onclick="selectPlanAndNavigate('Platinum')" class="w-full py-3.5 px-5 rounded-xl font-semibold text-sm bg-ghfau-navy hover:bg-ghfau-navyDark text-white transition-all">
                 Seleccionar Plan Platinum
               </button>
             </div>
           </div>
-
         </div>
 
-        <!-- Tabla Comparativa -->
         <div class="bg-slate-50 rounded-3xl p-5 sm:p-8 border border-slate-200/90">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
             <div>
@@ -821,78 +727,26 @@
                 </tr>
               </thead>
               <tbody class="divide-y divide-slate-100 text-xs sm:text-sm text-slate-700">
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Diagnóstico inicial</td>
-                  <td class="py-3.5 px-5 text-center font-medium text-ghfau-teal">Incluido</td>
-                  <td class="py-3.5 px-5 text-center font-medium text-ghfau-teal bg-ghfau-tealSoft/30">Incluido</td>
-                  <td class="py-3.5 px-5 text-center font-medium text-ghfau-teal">Incluido</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Asesoría especializada</td>
-                  <td class="py-3.5 px-5 text-center">Básica</td>
-                  <td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Avanzada</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Integral</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Capacitación</td>
-                  <td class="py-3.5 px-5 text-center">Básica</td>
-                  <td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Especializada</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Ejecutiva e integral</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Gestión de procesos</td>
-                  <td class="py-3.5 px-5 text-center">Inicial</td>
-                  <td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Intervención</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Transformación</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Auditoría médica y de cuentas</td>
-                  <td class="py-3.5 px-5 text-center">Asesoría</td>
-                  <td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Intervención</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Integral</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Supervisión</td>
-                  <td class="py-3.5 px-5 text-center">Puntual</td>
-                  <td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Mensual</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Continua según proyecto</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Indicadores (KPIs)</td>
-                  <td class="py-3.5 px-5 text-center">Iniciales</td>
-                  <td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Mensuales</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Trimestrales y ejecutivos</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Plan de mejora</td>
-                  <td class="py-3.5 px-5 text-center">Recomendaciones</td>
-                  <td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Sectorial</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Integral</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80">
-                  <td class="py-3.5 px-5 font-semibold text-ghfau-navy">Reestructuración organizacional</td>
-                  <td class="py-3.5 px-5 text-center text-slate-400">No incluida</td>
-                  <td class="py-3.5 px-5 text-center bg-ghfau-tealSoft/30">Según alcance</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-teal">Incluida</td>
-                </tr>
-                <tr class="hover:bg-slate-50/80 bg-slate-50/60">
-                  <td class="py-3.5 px-5 font-bold text-ghfau-navy">Duración de acompañamiento</td>
-                  <td class="py-3.5 px-5 text-center font-semibold">Puntual</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-teal bg-ghfau-tealSoft/50">3 meses</td>
-                  <td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">1 año</td>
-                </tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Diagnóstico inicial</td><td class="py-3.5 px-5 text-center font-medium text-ghfau-teal">Incluido</td><td class="py-3.5 px-5 text-center font-medium text-ghfau-teal bg-ghfau-tealSoft/30">Incluido</td><td class="py-3.5 px-5 text-center font-medium text-ghfau-teal">Incluido</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Asesoría especializada</td><td class="py-3.5 px-5 text-center">Básica</td><td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Avanzada</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Integral</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Capacitación</td><td class="py-3.5 px-5 text-center">Básica</td><td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Especializada</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Ejecutiva e integral</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Gestión de procesos</td><td class="py-3.5 px-5 text-center">Inicial</td><td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Intervención</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Transformación</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Auditoría médica y de cuentas</td><td class="py-3.5 px-5 text-center">Asesoría</td><td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Intervención</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Integral</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Supervisión</td><td class="py-3.5 px-5 text-center">Puntual</td><td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Mensual</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Continua según proyecto</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Indicadores (KPIs)</td><td class="py-3.5 px-5 text-center">Iniciales</td><td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Mensuales</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Trimestrales y ejecutivos</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Plan de mejora</td><td class="py-3.5 px-5 text-center">Recomendaciones</td><td class="py-3.5 px-5 text-center font-medium bg-ghfau-tealSoft/30">Sectorial</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">Integral</td></tr>
+                <tr class="hover:bg-slate-50/80"><td class="py-3.5 px-5 font-semibold text-ghfau-navy">Reestructuración organizacional</td><td class="py-3.5 px-5 text-center text-slate-400">No incluida</td><td class="py-3.5 px-5 text-center bg-ghfau-tealSoft/30">Según alcance</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-teal">Incluida</td></tr>
+                <tr class="hover:bg-slate-50/80 bg-slate-50/60"><td class="py-3.5 px-5 font-bold text-ghfau-navy">Duración de acompañamiento</td><td class="py-3.5 px-5 text-center font-semibold">Puntual</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-teal bg-ghfau-tealSoft/50">3 meses</td><td class="py-3.5 px-5 text-center font-bold text-ghfau-navy">1 año</td></tr>
               </tbody>
             </table>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- ==================== VISTA 5: METODOLOGÍA Y KPIs (OCULTA AL INICIO) ==================== -->
+    <!-- ==================== VISTA 5: METODOLOGÍA Y KPIs ==================== -->
     <section id="view-metodologia" class="page-view hidden fade-in pt-28 pb-20 bg-slate-50">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <div class="mb-20">
           <div class="text-center max-w-3xl mx-auto mb-12">
             <span class="inline-block text-xs font-bold uppercase tracking-widest text-ghfau-teal bg-ghfau-tealSoft px-3.5 py-1.5 rounded-full mb-3">
@@ -913,9 +767,7 @@
                 <i data-lucide="search-check" class="w-6 h-6 text-ghfau-teal"></i>
               </div>
               <h3 class="font-display font-bold text-lg text-ghfau-navy mb-2">Diagnosticar las causas</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Evaluamos a fondo las debilidades administrativas, financieras, asistenciales y de facturación estableciendo una línea base clara.
-              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">Evaluamos a fondo las debilidades administrativas, financieras, asistenciales y de facturación estableciendo una línea base clara.</p>
             </div>
 
             <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-card relative">
@@ -924,9 +776,7 @@
                 <i data-lucide="pen-tool" class="w-6 h-6 text-ghfau-teal"></i>
               </div>
               <h3 class="font-display font-bold text-lg text-ghfau-navy mb-2">Diseñar soluciones personalizadas</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Estructuramos planes de acción viables, manuales de procedimientos, protocolos y estrategias tarifarias ajustadas a su institución.
-              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">Estructuramos planes de acción viables, manuales de procedimientos, protocolos y estrategias tarifarias ajustadas a su institución.</p>
             </div>
 
             <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-card relative">
@@ -935,9 +785,7 @@
                 <i data-lucide="users" class="w-6 h-6 text-ghfau-navy"></i>
               </div>
               <h3 class="font-display font-bold text-lg text-ghfau-navy mb-2">Intervenir, capacitar y acompañar</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Trabajamos hombro a hombro con las áreas priorizadas, capacitando al equipo y supervisando la ejecución operativa en sitio.
-              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">Trabajamos hombro a hombro con las áreas priorizadas, capacitando al equipo y supervisando la ejecución operativa en sitio.</p>
             </div>
 
             <div class="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-card relative">
@@ -946,54 +794,39 @@
                 <i data-lucide="line-chart" class="w-6 h-6 text-ghfau-navy"></i>
               </div>
               <h3 class="font-display font-bold text-lg text-ghfau-navy mb-2">Medir avances y evaluar</h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                Monitoreamos tableros de indicadores (KPIs) con periodicidad definida para asegurar resultados medibles y sostenibles.
-              </p>
+              <p class="text-sm text-slate-600 leading-relaxed">Monitoreamos tableros de indicadores (KPIs) con periodicidad definida para asegurar resultados medibles y sostenibles.</p>
             </div>
           </div>
         </div>
 
-        <!-- Tablero Interactivo de KPIs -->
         <div class="bg-ghfau-navy rounded-3xl p-6 sm:p-10 text-white shadow-soft">
           <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
             <div>
               <span class="inline-block text-xs font-bold uppercase tracking-widest text-ghfau-tealBright bg-white/10 px-3.5 py-1.5 rounded-full mb-3">
                 Control de Gestión Basado en Datos
               </span>
-              <h3 class="font-display font-extrabold text-2xl sm:text-3xl">
-                Tablero de Indicadores Clave de Desempeño (KPIs)
-              </h3>
+              <h3 class="font-display font-extrabold text-2xl sm:text-3xl">Tablero de Indicadores Clave de Desempeño (KPIs)</h3>
               <p class="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl">
                 Acordamos métricas con definición, fórmula, fuente, responsable y línea base al inicio de cada proyecto. Selecciona un área para explorar sus KPIs:
               </p>
             </div>
 
             <div class="flex flex-wrap gap-2" id="kpi-tabs">
-              <button type="button" onclick="selectKpiArea('facturacion')" data-kpi="facturacion" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-ghfau-teal text-white transition-all">
-                Facturación y Auditoría
-              </button>
-              <button type="button" onclick="selectKpiArea('finanzas')" data-kpi="finanzas" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-slate-200 transition-all">
-                Finanzas del Cliente
-              </button>
-              <button type="button" onclick="selectKpiArea('calidad')" data-kpi="calidad" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-slate-200 transition-all">
-                Calidad y Procesos
-              </button>
-              <button type="button" onclick="selectKpiArea('experiencia')" data-kpi="experiencia" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-slate-200 transition-all">
-                Gestión y Experiencia
-              </button>
+              <button type="button" onclick="selectKpiArea('facturacion')" data-kpi="facturacion" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-ghfau-teal text-white transition-all">Facturación y Auditoría</button>
+              <button type="button" onclick="selectKpiArea('finanzas')" data-kpi="finanzas" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-slate-200 transition-all">Finanzas del Cliente</button>
+              <button type="button" onclick="selectKpiArea('calidad')" data-kpi="calidad" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-slate-200 transition-all">Calidad y Procesos</button>
+              <button type="button" onclick="selectKpiArea('experiencia')" data-kpi="experiencia" class="kpi-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-slate-200 transition-all">Gestión y Experiencia</button>
             </div>
           </div>
 
           <div id="kpi-display" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 fade-in"></div>
         </div>
-
       </div>
     </section>
 
-    <!-- ==================== VISTA 6: CONTACTO (OCULTA AL INICIO) ==================== -->
+    <!-- ==================== VISTA 6: CONTACTO ==================== -->
     <section id="view-contacto" class="page-view hidden fade-in pt-28 pb-20 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           
           <div class="lg:col-span-5 space-y-6">
@@ -1005,7 +838,7 @@
                 Iniciemos la transformación de su institución
               </h2>
               <p class="text-slate-600 mt-3 text-sm sm:text-base leading-relaxed">
-                Contáctenos para coordinar una reunión ejecutiva o solicitar un diagnóstico inicial adaptado a las necesidades de su clínica, hospital o centro médico.
+                Contáctenos por correo o teléfono para coordinar una reunión ejecutiva o solicitar un diagnóstico inicial adaptado a las necesidades de su clínica, hospital o centro médico.
               </p>
             </div>
 
@@ -1036,6 +869,18 @@
 
                 <div class="flex items-center gap-3">
                   <div class="w-9 h-9 rounded-xl bg-ghfau-tealSoft text-ghfau-teal flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <span class="block text-xs text-slate-500">Correo Corporativo</span>
+                    <a href="mailto:contacto@ghfaumedical.com" class="font-bold text-ghfau-navy hover:text-ghfau-teal transition-colors text-base break-all">
+                      contacto@ghfaumedical.com
+                    </a>
+                  </div>
+                </div>
+
+                <div class="flex items-center gap-3">
+                  <div class="w-9 h-9 rounded-xl bg-ghfau-tealSoft text-ghfau-teal flex items-center justify-center flex-shrink-0">
                     <i data-lucide="phone-call" class="w-4 h-4"></i>
                   </div>
                   <div>
@@ -1057,14 +902,18 @@
                 </div>
               </div>
 
-              <div class="pt-2 grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <a href="tel:+18098518090" class="inline-flex items-center justify-center gap-2 bg-ghfau-navy hover:bg-ghfau-navyDark text-white font-semibold py-3 px-4 rounded-xl text-sm transition-all">
-                  <i data-lucide="phone" class="w-4 h-4"></i>
-                  <span>Llamar Ahora</span>
+              <div class="pt-2 grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                <a href="mailto:contacto@ghfaumedical.com" class="inline-flex items-center justify-center gap-2 bg-ghfau-navy hover:bg-ghfau-navyDark text-white font-semibold py-3 px-3 rounded-xl text-xs sm:text-sm transition-all">
+                  <i data-lucide="mail" class="w-4 h-4"></i>
+                  <span>Correo</span>
                 </a>
-                <a href="https://wa.me/18098518090?text=Hola%20GHFAU%20Medical%20Services,%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20consultor%C3%ADa%20y%20diagn%C3%B3stico%20institucional." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#16A085] hover:bg-[#12876f] text-white font-semibold py-3 px-4 rounded-xl text-sm shadow-sm transition-all">
+                <a href="tel:+18098518090" class="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-900 text-white font-semibold py-3 px-3 rounded-xl text-xs sm:text-sm transition-all">
+                  <i data-lucide="phone" class="w-4 h-4"></i>
+                  <span>Llamar</span>
+                </a>
+                <a href="https://wa.me/18098518090?text=Hola%20GHFAU%20Medical%20Services,%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios%20de%20consultor%C3%ADa%20y%20diagn%C3%B3stico%20institucional." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-[#16A085] hover:bg-[#12876f] text-white font-semibold py-3 px-3 rounded-xl text-xs sm:text-sm shadow-sm transition-all">
                   <i data-lucide="message-circle" class="w-4 h-4"></i>
-                  <span>WhatsApp Directo</span>
+                  <span>WhatsApp</span>
                 </a>
               </div>
             </div>
@@ -1074,16 +923,22 @@
             <div class="bg-white rounded-3xl p-6 sm:p-9 shadow-soft border border-slate-200/90">
               <div class="mb-6">
                 <h3 class="font-display font-bold text-2xl text-ghfau-navy">Solicitar Diagnóstico o Cotización</h3>
-                <p class="text-sm text-slate-500 mt-1">Complete los datos de su institución para preparar una propuesta personalizada.</p>
+                <p class="text-sm text-slate-500 mt-1">
+                  El envío se despacha directamente a <strong class="text-ghfau-navy">contacto@ghfaumedical.com</strong>.
+                </p>
               </div>
 
-              <form id="diagnostic-form" class="space-y-5" novalidate>
+              <form id="diagnostic-form" action="https://formsubmit.co/ajax/contacto@ghfaumedical.com" method="POST" class="space-y-5" novalidate>
+                <input type="hidden" name="_subject" id="form-subject" value="Nueva solicitud de diagnóstico - GHFAU Medical Services" />
+                <input type="hidden" name="_template" value="table" />
+                <input type="hidden" name="_captcha" value="false" />
+
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
                   <div>
                     <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                       Nombre y Cargo del Solicitante *
                     </label>
-                    <input type="text" id="contact-name" required placeholder="Ej. Dr. Carlos Méndez - Director Médico"
+                    <input type="text" id="contact-name" name="solicitante" required placeholder="Ej. Dr. Carlos Méndez - Director Médico"
                            class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all" />
                   </div>
 
@@ -1091,17 +946,25 @@
                     <label for="institution-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                       Nombre de la Institución *
                     </label>
-                    <input type="text" id="institution-name" required placeholder="Ej. Centro Médico Integral..."
+                    <input type="text" id="institution-name" name="institucion" required placeholder="Ej. Centro Médico Integral..."
                            class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all" />
                   </div>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                  <div>
+                    <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
+                      Correo Electrónico *
+                    </label>
+                    <input type="email" id="contact-email" name="email" required placeholder="direccion@clinica.com"
+                           class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all" />
+                  </div>
+
                   <div>
                     <label for="contact-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                       Teléfono / WhatsApp *
                     </label>
-                    <input type="tel" id="contact-phone" required placeholder="Ej. 809-000-0000"
+                    <input type="tel" id="contact-phone" name="telefono" required placeholder="Ej. 809-000-0000"
                            class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all" />
                   </div>
 
@@ -1109,7 +972,7 @@
                     <label for="institution-type" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                       Tipo de Institución
                     </label>
-                    <select id="institution-type" class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all">
+                    <select id="institution-type" name="tipo_institucion" class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all">
                       <option value="Clínica Privada">Clínica Privada</option>
                       <option value="Hospital">Hospital</option>
                       <option value="Centro Diagnóstico / Especializado">Centro Diagnóstico / Especializado</option>
@@ -1124,7 +987,7 @@
                     <label for="plan-interest" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                       Línea / Plan de Interés
                     </label>
-                    <select id="plan-interest" class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all">
+                    <select id="plan-interest" name="plan_interes" class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all">
                       <option value="Diagnóstico Inicial / Por Definir">Diagnóstico Inicial / Por Definir</option>
                       <option value="Standard">Plan STANDARD (Nivel Inicial)</option>
                       <option value="Premium">Plan PREMIUM (Nivel Intermedio - 3 Meses)</option>
@@ -1137,7 +1000,7 @@
                     <label for="priority-area" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                       Área Prioritaria
                     </label>
-                    <select id="priority-area" class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all">
+                    <select id="priority-area" name="area_prioritaria" class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all">
                       <option value="Reducción de Glosas y Auditoría">Reducción de Glosas y Auditoría</option>
                       <option value="Facturación y Recaudación">Facturación y Recaudación</option>
                       <option value="Contratación y Tarifas con ARS">Contratación y Tarifas con ARS</option>
@@ -1152,16 +1015,16 @@
                   <label for="contact-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">
                     Breve descripción de su necesidad (Opcional)
                   </label>
-                  <textarea id="contact-notes" rows="3" placeholder="Cuéntenos brevemente los retos actuales de su institución..."
+                  <textarea id="contact-notes" name="mensaje" rows="3" placeholder="Cuéntenos brevemente los retos actuales de su institución..."
                             class="w-full px-4 py-3 text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-ghfau-teal focus:bg-white transition-all"></textarea>
                 </div>
 
                 <div id="form-feedback" class="hidden rounded-2xl p-4 text-sm"></div>
 
                 <div class="flex flex-col sm:flex-row gap-3 pt-1">
-                  <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 bg-ghfau-navy hover:bg-ghfau-navyDark text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition-all">
+                  <button type="submit" id="submit-btn" class="flex-1 inline-flex items-center justify-center gap-2 bg-ghfau-navy hover:bg-ghfau-navyDark disabled:opacity-60 text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition-all">
                     <i data-lucide="send" class="w-4 h-4 text-ghfau-tealBright"></i>
-                    <span>Registrar Solicitud</span>
+                    <span>Enviar por Correo</span>
                   </button>
                   <button type="button" onclick="sendViaWhatsApp()" class="inline-flex items-center justify-center gap-2 bg-ghfau-teal hover:bg-ghfau-tealBright text-white font-semibold py-3.5 px-6 rounded-xl shadow-md transition-all">
                     <i data-lucide="message-square" class="w-4 h-4"></i>
@@ -1225,6 +1088,10 @@
           <p class="text-xs text-slate-400">Gerente General</p>
           <div class="pt-1 space-y-1.5 text-sm">
             <p class="flex items-center gap-2">
+              <i data-lucide="mail" class="w-4 h-4 text-ghfau-tealBright"></i>
+              <a href="mailto:contacto@ghfaumedical.com" class="hover:text-white font-semibold break-all">contacto@ghfaumedical.com</a>
+            </p>
+            <p class="flex items-center gap-2">
               <i data-lucide="phone" class="w-4 h-4 text-ghfau-tealBright"></i>
               <a href="tel:+18098518090" class="hover:text-white font-semibold">809-851-8090</a>
             </p>
@@ -1234,7 +1101,6 @@
             </p>
           </div>
         </div>
-
       </div>
 
       <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
@@ -1249,20 +1115,11 @@
     lucide.createIcons();
     document.getElementById('current-year').textContent = new Date().getFullYear();
 
-    // SISTEMA DE NAVEGACIÓN POR VISTAS (SPA)
     function navigateTo(viewId) {
-      // 1. Ocultar todas las vistas
-      document.querySelectorAll('.page-view').forEach(section => {
-        section.classList.add('hidden');
-      });
-
-      // 2. Mostrar la vista seleccionada
+      document.querySelectorAll('.page-view').forEach(section => section.classList.add('hidden'));
       const targetView = document.getElementById(`view-${viewId}`);
-      if (targetView) {
-        targetView.classList.remove('hidden');
-      }
+      if (targetView) targetView.classList.remove('hidden');
 
-      // 3. Actualizar estado activo en el menú Desktop
       document.querySelectorAll('.nav-btn').forEach(btn => {
         if (btn.getAttribute('data-nav') === viewId) {
           btn.classList.remove('border-transparent');
@@ -1273,7 +1130,6 @@
         }
       });
 
-      // 4. Cerrar menú móvil si está abierto
       const mobileMenu = document.getElementById('mobile-menu');
       const iconOpen = document.getElementById('menu-icon-open');
       const iconClose = document.getElementById('menu-icon-close');
@@ -1281,12 +1137,10 @@
       iconOpen.classList.remove('hidden');
       iconClose.classList.add('hidden');
 
-      // 5. Subir suavemente al inicio de la página
       window.scrollTo({ top: 0, behavior: 'smooth' });
       lucide.createIcons();
     }
 
-    // Menú Móvil
     const mobileMenuBtn = document.getElementById('mobile-menu-btn');
     const mobileMenu = document.getElementById('mobile-menu');
     const iconOpen = document.getElementById('menu-icon-open');
@@ -1299,7 +1153,6 @@
       iconClose.classList.toggle('hidden', !isHidden);
     });
 
-    // Interactividad de Pilares en el Hero
     const heroPillarsData = [
       "<strong>Auditoría Médica y de Cuentas:</strong> Revisamos expedientes antes y después de facturar para minimizar objeciones de las ARS y acelerar el flujo de caja institucional.",
       "<strong>Optimización de Facturación:</strong> Estandarizamos el registro clínico y la codificación de servicios ambulatorios, especializados y hospitalarios para evitar fugas.",
@@ -1321,7 +1174,6 @@
       document.getElementById('hero-pillar-text').innerHTML = heroPillarsData[index];
     }
 
-    // Filosofía Estratégica
     const institutionalValues = [
       { name: "Excelencia", desc: "Buscar los más altos estándares de calidad en cada servicio y proyecto.", icon: "award" },
       { name: "Integridad", desc: "Actuar con honestidad, transparencia y responsabilidad.", icon: "shield" },
@@ -1348,7 +1200,6 @@
     function switchPhilosophyTab(tabName) {
       document.querySelectorAll('.phil-content').forEach(el => el.classList.add('hidden'));
       document.getElementById(`content-${tabName}`).classList.remove('hidden');
-
       document.querySelectorAll('.phil-tab').forEach(btn => {
         btn.classList.remove('bg-ghfau-navy', 'text-white');
         btn.classList.add('text-slate-600');
@@ -1359,7 +1210,6 @@
       lucide.createIcons();
     }
 
-    // Cartera de los 21 Servicios
     const servicesList = [
       { id: 1, title: "Servicios de Gestión Hospitalarios", cat: "gestion", catLabel: "Gestión Hospitalaria" },
       { id: 2, title: "Facturación y Auditoría Médica y de Cuentas", cat: "facturacion", catLabel: "Facturación y Auditoría" },
@@ -1390,7 +1240,6 @@
     function renderServices() {
       const grid = document.getElementById('services-grid');
       const emptyState = document.getElementById('services-empty');
-
       const filtered = servicesList.filter(item => {
         const matchesCat = currentFilter === 'all' || item.cat === currentFilter;
         const matchesText = item.title.toLowerCase().includes(currentSearch.toLowerCase()) ||
@@ -1430,7 +1279,6 @@
           </div>
         </div>
       `).join('');
-
       lucide.createIcons();
     }
 
@@ -1460,13 +1308,11 @@
 
     renderServices();
 
-    // Seleccionar Plan y navegar a Contacto
     function selectPlanAndNavigate(planName) {
       document.getElementById('plan-interest').value = planName;
       navigateTo('contacto');
     }
 
-    // Tabla Comparativa
     let tableVisible = true;
     function toggleComparisonTable() {
       const wrapper = document.getElementById('comparison-table-wrapper');
@@ -1479,7 +1325,6 @@
       lucide.createIcons();
     }
 
-    // Tablero KPI
     const kpiCatalog = {
       facturacion: [
         { title: "Porcentaje de Glosas", desc: "Relación entre el monto objetado por las ARS y el total facturado en el período.", tag: "Control Preventivo", icon: "percent" },
@@ -1530,54 +1375,124 @@
           <p class="text-xs text-slate-300 leading-relaxed">${kpi.desc}</p>
         </div>
       `).join('');
-
       lucide.createIcons();
     }
 
     selectKpiArea('facturacion');
 
-    // Formulario de Solicitud
+    // Formulario con envío real a contacto@ghfaumedical.com vía FormSubmit AJAX
     const form = document.getElementById('diagnostic-form');
     const feedback = document.getElementById('form-feedback');
+    const submitBtn = document.getElementById('submit-btn');
 
     function showFeedback(message, isSuccess) {
       feedback.classList.remove('hidden', 'bg-red-50', 'text-red-700', 'border-red-200', 'bg-ghfau-tealSoft', 'text-ghfau-navy', 'border-ghfau-teal');
-      if (isSuccess) {
-        feedback.classList.add('bg-ghfau-tealSoft', 'text-ghfau-navy', 'border', 'border-ghfau-teal');
-      } else {
-        feedback.classList.add('bg-red-50', 'text-red-700', 'border', 'border-red-200');
-      }
+      feedback.classList.add(
+        ...(isSuccess
+          ? ['bg-ghfau-tealSoft', 'text-ghfau-navy', 'border', 'border-ghfau-teal']
+          : ['bg-red-50', 'text-red-700', 'border', 'border-red-200'])
+      );
       feedback.innerHTML = message;
+      lucide.createIcons();
     }
 
-    form.addEventListener('submit', (e) => {
+    function buildMailtoFallback(payload) {
+      const subject = encodeURIComponent(`Solicitud de diagnóstico - ${payload.institucion}`);
+      const body = encodeURIComponent(
+        `Solicitante: ${payload.solicitante}\n` +
+        `Institución: ${payload.institucion} (${payload.tipo_institucion})\n` +
+        `Correo: ${payload.email}\n` +
+        `Teléfono: ${payload.telefono}\n` +
+        `Plan: ${payload.plan_interes}\n` +
+        `Área prioritaria: ${payload.area_prioritaria}\n` +
+        `Detalle: ${payload.mensaje || 'Sin detalle adicional'}`
+      );
+      return `mailto:contacto@ghfaumedical.com?subject=${subject}&body=${body}`;
+    }
+
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
+
       const name = document.getElementById('contact-name').value.trim();
       const institution = document.getElementById('institution-name').value.trim();
+      const email = document.getElementById('contact-email').value.trim();
       const phone = document.getElementById('contact-phone').value.trim();
+      const instType = document.getElementById('institution-type').value;
       const plan = document.getElementById('plan-interest').value;
       const area = document.getElementById('priority-area').value;
+      const notes = document.getElementById('contact-notes').value.trim();
 
-      if (!name || !institution || !phone) {
-        showFeedback('<strong>Por favor complete los campos obligatorios:</strong> Nombre, Institución y Teléfono de contacto.', false);
+      const emailValid = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+      if (!name || !institution || !emailValid || !phone) {
+        showFeedback('<strong>Complete los campos obligatorios:</strong> Nombre, Institución, un correo electrónico válido y Teléfono.', false);
         return;
       }
 
-      showFeedback(`
-        <div class="flex items-start gap-3">
-          <i data-lucide="check-circle-2" class="w-5 h-5 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
-          <div>
-            <strong>¡Solicitud registrada con éxito para ${institution}!</strong><br/>
-            Nuestro equipo ejecutivo liderado por la <strong>Dra. Inocencia Romeris Paula de Asencio</strong> evaluará su requerimiento (<strong>${plan}</strong> - ${area}) y le contactará al <strong>${phone}</strong>. También puede iniciar conversación inmediata haciendo clic en <em>"Enviar por WhatsApp"</em>.
-          </div>
-        </div>
-      `, true);
+      const payload = {
+        solicitante: name,
+        institucion: institution,
+        email,
+        telefono: phone,
+        tipo_institucion: instType,
+        plan_interes: plan,
+        area_prioritaria: area,
+        mensaje: notes || 'Sin detalle adicional',
+        _subject: `Solicitud de diagnóstico (${plan}) - ${institution}`,
+        _template: 'table',
+        _captcha: 'false'
+      };
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<i data-lucide="loader-2" class="w-4 h-4 animate-spin"></i><span>Enviando...</span>';
       lucide.createIcons();
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify(payload)
+        });
+
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || data.success === 'false') {
+          throw new Error(data.message || 'No se pudo enviar el correo.');
+        }
+
+        showFeedback(`
+          <div class="flex items-start gap-3">
+            <i data-lucide="check-circle-2" class="w-5 h-5 text-ghfau-teal flex-shrink-0 mt-0.5"></i>
+            <div>
+              <strong>¡Correo enviado a contacto@ghfaumedical.com!</strong><br/>
+              Se registró la solicitud de <strong>${institution}</strong> (${plan} - ${area}). Si es el primer envío, recuerde activar la confirmación de FormSubmit en la bandeja de <strong>contacto@ghfaumedical.com</strong>.
+            </div>
+          </div>
+        `, true);
+        form.reset();
+      } catch (err) {
+        const mailtoHref = buildMailtoFallback(payload);
+        showFeedback(`
+          <div class="flex items-start gap-3">
+            <i data-lucide="alert-circle" class="w-5 h-5 text-red-600 flex-shrink-0 mt-0.5"></i>
+            <div>
+              <strong>No se pudo completar el envío automático.</strong><br/>
+              Puede despacharlo directamente desde su cliente de correo a <a href="${mailtoHref}" class="underline font-semibold">contacto@ghfaumedical.com</a> o usar <em>"Enviar por WhatsApp"</em>.
+            </div>
+          </div>
+        `, false);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<i data-lucide="send" class="w-4 h-4 text-ghfau-tealBright"></i><span>Enviar por Correo</span>';
+        lucide.createIcons();
+      }
     });
 
     function sendViaWhatsApp() {
       const name = document.getElementById('contact-name').value.trim() || 'No especificado';
       const institution = document.getElementById('institution-name').value.trim() || 'No especificada';
+      const email = document.getElementById('contact-email').value.trim() || 'No especificado';
       const instType = document.getElementById('institution-type').value;
       const plan = document.getElementById('plan-interest').value;
       const area = document.getElementById('priority-area').value;
@@ -1586,14 +1501,14 @@
       let msg = `Hola *GHFAU MEDICAL SERVICES, SRL*, solicito información para un diagnóstico institucional:%0A%0A`;
       msg += `• *Solicitante:* ${encodeURIComponent(name)}%0A`;
       msg += `• *Institución:* ${encodeURIComponent(institution)} (${encodeURIComponent(instType)})%0A`;
+      msg += `• *Correo:* ${encodeURIComponent(email)}%0A`;
       msg += `• *Plan de interés:* ${encodeURIComponent(plan)}%0A`;
       msg += `• *Área prioritaria:* ${encodeURIComponent(area)}%0A`;
-      if (notes) {
-        msg += `• *Detalle:* ${encodeURIComponent(notes)}%0A`;
-      }
+      if (notes) msg += `• *Detalle:* ${encodeURIComponent(notes)}%0A`;
 
       window.open(`https://wa.me/18098518090?text=${msg}`, '_blank', 'noopener,noreferrer');
     }
   </script>
 </body>
 </html>
+```[cite: 11]
